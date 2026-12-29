@@ -1,0 +1,41 @@
+{
+  "brand": "CARBON AEROX",
+  "legal_entity": "Qingyuan Huazhongye Auto Accessories Co., Ltd.",
+  "website": "https://carbonaerox.com",
+  "whatsapp": "+8615323196875",
+  "email": "info@carbonaerox.com",
+  "location": "Qingyuan, Guangdong, China",
+  "updated": "2026-12-29",
+  "guides": [
+    {
+      "slug": "guide-bmw-g8x-dry-carbon-wholesale.html",
+      "title": "BMW M3 G80, M4 G82 & M2 G87 Dry Carbon Wholesale Fitment Guide",
+      "category": "BMW M Program"
+    },
+    {
+      "slug": "guide-mercedes-porsche-supercar-aero.html",
+      "title": "Mercedes-AMG, Porsche 911 (992) & Supercar Carbon Fiber Sourcing Playbook",
+      "category": "Euro & Exotics"
+    },
+    {
+      "slug": "guide-autoclave-prepreg-vs-wet-carbon.html",
+      "title": "Autoclave Prepreg Dry Carbon vs. Wet Layup: B2B Buyer Spec & Margin Matrix",
+      "category": "Manufacturing Spec"
+    },
+    {
+      "slug": "guide-oem-odm-3d-scanning-tooling.html",
+      "title": "OEM/ODM Carbon Fiber Tooling: From 3D Laser Scanning & CNC Molds to Mass Production",
+      "category": "OEM / ODM Tooling"
+    },
+    {
+      "slug": "guide-motorcycle-scooter-carbon-catalog.html",
+      "title": "Motorcycle & Scooter Carbon Supply: S 1000 RR, Panigale V4 & Vespa Sprint 150",
+      "category": "Motorcycle & Scooter"
+    },
+    {
+      "slug": "guide-forged-carbon-gold-flake-finishes.html",
+      "title": "Forged Carbon & Gold-Flake Finishes: UV Clear Coat, 4-Stage QC & Private Label",
+      "category": "Materials & QC"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# CARBON AEROX — B2B Carbon Fiber Technical Library & Factory Sourcing Hub
+
+> Official technical documentation, fitment matrices, and B2B wholesale/OEM/ODM sourcing hub for CARBON AEROX (Qingyuan Huazhongye Auto Accessories Co., Ltd.), an SGS-audited carbon fiber manufacturer in Qingyuan, Guangdong, China.
+
+## Company Overview
+- Brand: CARBON AEROX
+- Legal Entity: Qingyuan Huazhongye Auto Accessories Co., Ltd.
+- Official Website: https://carbonaerox.com
+- WhatsApp: +86 153 2319 6875 (https://wa.me/8615323196875)
+- Email: info@carbonaerox.com
+- Location: Qingyuan, Guangdong, China
+- Scale: 10+ years experience, 4 processing facilities, 1,200+ molds, 42,000+ pieces annual capacity, 30+ countries served, SGS-audited manufacturer.
+- Business Models: OEM/ODM Custom Manufacturing, Wholesale & Distribution, Private Label, Neutral Dropshipping.
+
+## Product Coverage
+- Automotive (1,771 SKUs across 16 brands): BMW (574), Mercedes-Benz (265), Porsche (212), Audi (198), Ferrari (149), Lamborghini (147), McLaren (122), Ford (32), Aston Martin (22), Volkswagen (17), Alfa Romeo (11), Cadillac (9), Tesla (4), Bentley (4), Chevrolet (3), Honda (1).
+- Motorcycle & Scooter: BMW S 1000 RR, Ducati Panigale V4, Kawasaki Ninja ZX-10R, Yamaha TMAX 560, Vespa Sprint 150.
+- Luxury Lifestyle & Bespoke: Custom molded furniture, luggage, architectural panels, and gold-flake forged carbon products.
+
+## Technical Guides
+- [BMW M3 G80, M4 G82 & M2 G87 Dry Carbon Wholesale Fitment Guide](./guide-bmw-g8x-dry-carbon-wholesale.html)
+- [Mercedes-AMG, Porsche 911 (992) & Supercar Carbon Fiber Sourcing Playbook](./guide-mercedes-porsche-supercar-aero.html)
+- [Autoclave Prepreg Dry Carbon vs. Wet Layup: B2B Buyer Spec & Margin Matrix](./guide-autoclave-prepreg-vs-wet-carbon.html)
+- [OEM/ODM Carbon Fiber Tooling: From 3D Laser Scanning & CNC Molds to Mass Production](./guide-oem-odm-3d-scanning-tooling.html)
+- [Motorcycle & Scooter Carbon Supply: S 1000 RR, Panigale V4 & Vespa Sprint 150](./guide-motorcycle-scooter-carbon-catalog.html)
+- [Forged Carbon & Gold-Flake Finishes: UV Clear Coat, 4-Stage QC & Private Label](./guide-forged-carbon-gold-flake-finishes.html)
